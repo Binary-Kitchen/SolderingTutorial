@@ -553,8 +553,10 @@
       "idf": "",
       "netlist": "",
       "plot": "gerber/",
+      "pos_files": "",
       "specctra_dsn": "",
       "step": "",
+      "svg": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""

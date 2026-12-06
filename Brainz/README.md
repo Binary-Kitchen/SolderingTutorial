@@ -36,7 +36,7 @@ A square 125mm x 125m translucent envelope, laser printed
 
 - Board: [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de) - Binary Kitchen e.V.
 - PCB design: zaesa & Timo
-- Artwork: Two Photon Art - [CC-BY-SA-NC 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de)
+- Artwork: Two Photon Art - [CC-BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de)
 The Artwork is licensed non commercial only and only for this project.
 
 ### Get Soldering Kits

@@ -10356,7 +10356,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "PCB-Design: zaesa Timo venti\nArtwork: Two Photon Art\nCC-BY-SA 4.0"
+	(gr_text "PCB-Design: zaesa Timo venti\nArtwork: Two Photon Art\nCC-BY-NC-SA 4.0"
 		(at 125.5 100.25 25)
 		(layer "B.SilkS")
 		(uuid "1e1b64e6-7922-4266-b440-243814b12d4a")
